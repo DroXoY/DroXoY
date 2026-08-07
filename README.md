@@ -49,8 +49,3 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=droxoy&theme=tokyonight&hide_border=true" width="98%" />
 </p>
 
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=droxoy&label=Profile%20Views&color=0e75b6&style=flat-square" />
-</div>
