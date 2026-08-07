@@ -41,10 +41,12 @@
 
 ### 📊 GitHub Analytics
 
-
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=droxoy&theme=tokyonight&hide_border=true" width="98%" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=droxoy&theme=tokyonight&hide_border=true" width="97%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=droxoy&theme=tokyonight&hide_border=true" width="98%" />
 </p>
 
 ---
