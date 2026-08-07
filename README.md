@@ -11,9 +11,9 @@
 ---
 
 ### 👨‍💻 About Me
-- 🌐 **Personal Website:** [droxoy.github.io](https://droxoy.github.io/)
+- 🌐 **My Portofolio:** [droxoy.github.io](https://droxoy.github.io/)
 - 📧 **Contact:** [mike170404@gmail.com](mailto:mike170404@gmail.com)
-- 🎯 **Focus:** Web Development, Database Management, & UI/UX Design
+- 🎯 **Focus:** Web & Mobile Development
 
 ---
 
